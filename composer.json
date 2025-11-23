@@ -1,0 +1,10 @@
+{
+    "name": "pen-con-error/pension-analysis",
+    "description": "Pension contribution analysis tool",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "laravel/prompts": "^0.1",
+        "nesbot/carbon": "^3.10"
+    }
+}
